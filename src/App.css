@@ -170,3 +170,27 @@ body {
     }
   }
 }
+
+@media (max-width: 1000px) {
+  .wrap {
+    .board {
+      .cards {
+        li {
+          width: calc((100% - 10px) / 2);
+        }
+      }
+    }
+  }
+  @media (max-width: 600px) {
+    .wrap {
+      .board {
+        .cards {
+          li {
+            width: 100%;
+            border: none;
+          }
+        }
+      }
+    }
+  }
+}
