@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { Routes, Route, Link } from "react-router-dom";
 import Board from "./Board";
 import Qna from "./Qna";
 
@@ -23,7 +23,7 @@ function News() {
           <Link to="/sports">
             <button>스포츠</button>
           </Link>
-          <Link to="/Q&A">
+          <Link to="/QnA">
             <button className="qa">Q&A</button>
           </Link>
         </div>
@@ -44,7 +44,7 @@ function News() {
             element={<Board category="entertainment" />}
           ></Route>
           <Route path="/sports" element={<Board category="sports" />}></Route>
-          <Route path="/Q&A" element={<Qna />}></Route>
+          <Route path="/QnA" element={<Qna />}></Route>
         </Routes>
       </div>
     </div>

@@ -74,7 +74,7 @@ body {
   .board02 {
     width: 100%;
     margin: 0px auto;
-    color: var(--co04);
+    color: #555;
     h5 {
       text-align: center;
       color: var(--co02);
@@ -112,7 +112,7 @@ body {
         .content {
           width: 100%;
           height: 100%;
-          background-color: antiquewhite;
+          background-color: var(--co01);
           display: none;
           border-radius: 10px;
           padding: 50px;
