@@ -2,25 +2,16 @@ import { useEffect, useState } from "react";
 
 function Board({ category }) {
   const [news, setNews] = useState([]);
-  // const API_KEY = import.meta.env.VITE_APIKEY;
+  const API_KEY = import.meta.env.VITE_APIKEY;
 
-  const getNews = async (category) => {
-    const url = `/api/news?category=${category}`;
-
+  const getNews = async () => {
+    const url = import.meta.env.DEV
+      ? `https://gnews.io/api/v4/top-headlines?category=${category}&lang=ko&apikey=${API_KEY}`
+      : `/api/news?category=${category}`;
     const res = await fetch(url);
-
     const data = await res.json();
-
     setNews(data.articles);
   };
-
-  // const getNews = async () => {
-  //   const response = await fetch(
-  //     `https://gnews.io/api/v4/top-headlines?category=${category}&lang=ko&apikey=${API_KEY}`,
-  //   );
-  //   const data = await response.json();
-  //   setNews(data.articles);
-  // };
 
   useEffect(() => {
     getNews();

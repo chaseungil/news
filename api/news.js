@@ -5,9 +5,7 @@ async function handler(req, res) {
   // 검색어와 카테고리 가져오기
   const { category } = req.query;
 
-  let url;
-
-  url = `https://gnews.io/api/v4/top-headlines?category=${category || "general"}&lang=ko&apikey=${API_KEY}`;
+  let url = `https://gnews.io/api/v4/top-headlines?category=${category}&lang=ko&apikey=${API_KEY}`;
 
   // GNews에 뉴스 요청
   const response = await fetch(url);
